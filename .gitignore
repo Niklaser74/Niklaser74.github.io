@@ -3,3 +3,5 @@ dist/
 test-results/
 # Projektlokalt Obsidian-vault (dokumentation, idéer) — får aldrig committas.
 docs-vault/
+# Lokal förhandsvisningskonfiguration för Claude Code, inte projektets
+.claude/

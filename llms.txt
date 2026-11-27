@@ -1,0 +1,29 @@
+# snails.se
+
+> Klassiska spel i snigelversion, samlade i en trädgård. Sex spel är spelbara,
+> alla gratis och körda direkt i webbläsaren utan installation, på svenska och
+> engelska. Långsamheten är skämtet: samma sniglar, ritade av samma kod, i varje
+> spel. Gjorda av Knackpot AB i Hofors, Sverige.
+
+## Spelen
+
+- [Snäckmageddon](https://snails.se/snailmageddon/): Turbaserat artilleri med afrikanska jättesnäckor, i stil med Worms. Mot datorn, mot kompisar på samma skärm, eller via Snigelpost i egen takt där man gör ett drag när man hinner. Har Dagens skott med topplista. Fungerar offline.
+- [Snailman](https://snails.se/snailman/): Pac-Man där jägarna jagar i snigelfart. Slemspåret är mekaniken: det är blött en stund, man får inte korsa sitt eget, och förföljarna halkar på det. Har Dagens labyrint med topplista och turneringar via Snigelpost.
+- [Snäckschack](https://snails.se/snailchess/): Schack där pjäserna kryper till sin ruta. Snällt schack för nybörjare, eller lägen där varje slag avgörs i en liten duell. Mot datorn, två på samma enhet, eller via Snigelpost. Fungerar offline.
+- [Snigelkrattan](https://snails.se/snailrake/): Du är trädgårdsmästaren och släpper sniglar från en kratta. Likadana sniglar växer ihop till nästa nivå, och högen får inte nå toppen. Har Dagens hög, topplista och turneringar. Spelidé av Katie Norling. Fungerar offline.
+- [Snail Story](https://snails.se/snailstory/): Sköt om en snigel i verklig tid. Den lever i tre år, kan inte dö av vanskötsel utan bommar igen skalet och väntar, och skriver en rad i dagboken varje dygn. Fungerar offline.
+- [Luffarsnigel](https://snails.se/snailrow/): Fyra spel i ett, byggda kring tre i rad och luffarschack. Bland annat ett läge där man bara har tre sniglar och flyttar dem vidare, en kapplöpning utan turordning, och en vandrande rad där ingen står still. Spelidé av Katie Norling. Fungerar offline.
+
+## Om sajten
+
+- [Startsidan](https://snails.se/): Alla spelen, trädgården de utspelar sig i, och figurerna som återkommer.
+- [Integritetspolicy](https://snails.se/privacy.html): Vad som lagras och av vem, på svenska och engelska. Gäller alla spel i serien.
+- [Knackpot](https://knackpot.se): Mjukvarustudion bakom spelen.
+
+## Att veta
+
+- Spelen är gratis. Inga annonser och ingen spårning på snails.se.
+- De flesta spelen går att installera som app och spela utan nätverk.
+- Ett konto delas av hela serien och behövs bara för sådant som kräver en
+  motpart, till exempel matcher mot andra och topplistor. Det skapas anonymt.
+- Snäckmageddon finns också på [itch.io](https://knackpot.itch.io/snailmageddon).

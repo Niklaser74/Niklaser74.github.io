@@ -29,6 +29,99 @@
 <meta name="twitter:image" content="https://snails.se/img/og-1200x630.png">
 <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/css/hub.css">
+<!-- Vad sajten är, i maskinläsbar form. Bara sådant som också står som text på
+     sidan: namn, adress, beskrivning, gratis, körs i webbläsaren. Inga betyg,
+     inga spelarsiffror. Nytt spel = ett objekt till i @graph. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://knackpot.se/#org",
+      "name": "Knackpot AB",
+      "url": "https://knackpot.se",
+      "email": "hej@snails.se",
+      "address": { "@type": "PostalAddress", "addressLocality": "Hofors", "addressCountry": "SE" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://snails.se/#website",
+      "url": "https://snails.se/",
+      "name": "snails.se",
+      "description": "Klassiska spel i snigelversion, samlade i en trädgård. Gratis och körda direkt i webbläsaren.",
+      "inLanguage": ["sv", "en"],
+      "publisher": { "@id": "https://knackpot.se/#org" }
+    },
+    {
+      "@type": "VideoGame",
+      "name": "Snäckmageddon",
+      "url": "https://snails.se/snailmageddon/",
+      "description": "Turbaserat artilleri med afrikanska jättesnäckor. Mot datorn, mot kompisar på samma skärm eller via Snigelpost i egen takt.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Webbläsare",
+      "inLanguage": ["sv", "en"],
+      "publisher": { "@id": "https://knackpot.se/#org" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "SEK" }
+    },
+    {
+      "@type": "VideoGame",
+      "name": "Snailman",
+      "url": "https://snails.se/snailman/",
+      "description": "Pac-Man där jägarna jagar i snigelfart. Slemspåret är mekaniken: du får inte korsa ditt eget, och förföljarna halkar på det.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Webbläsare",
+      "inLanguage": ["sv", "en"],
+      "publisher": { "@id": "https://knackpot.se/#org" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "SEK" }
+    },
+    {
+      "@type": "VideoGame",
+      "name": "Snäckschack",
+      "url": "https://snails.se/snailchess/",
+      "description": "Schack där pjäserna kryper till sin ruta. Snällt schack för nybörjare, eller lägen där varje slag avgörs i en liten duell.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Webbläsare",
+      "inLanguage": ["sv", "en"],
+      "publisher": { "@id": "https://knackpot.se/#org" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "SEK" }
+    },
+    {
+      "@type": "VideoGame",
+      "name": "Snigelkrattan",
+      "url": "https://snails.se/snailrake/",
+      "description": "Du är trädgårdsmästaren och släpper sniglar från en kratta. Likadana växer ihop, och högen får inte nå toppen.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Webbläsare",
+      "inLanguage": ["sv", "en"],
+      "publisher": { "@id": "https://knackpot.se/#org" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "SEK" }
+    },
+    {
+      "@type": "VideoGame",
+      "name": "Snail Story",
+      "url": "https://snails.se/snailstory/",
+      "description": "Sköt om en snigel i verklig tid. Den lever i tre år, kan inte dö av vanskötsel och skriver en rad i dagboken varje dygn.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Webbläsare",
+      "inLanguage": ["sv", "en"],
+      "publisher": { "@id": "https://knackpot.se/#org" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "SEK" }
+    },
+    {
+      "@type": "VideoGame",
+      "name": "Luffarsnigel",
+      "url": "https://snails.se/snailrow/",
+      "description": "Fyra spel i ett, byggda kring tre i rad och luffarschack. Bland annat en kapplöpning utan turordning och en vandrande rad.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Webbläsare",
+      "inLanguage": ["sv", "en"],
+      "publisher": { "@id": "https://knackpot.se/#org" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "SEK" }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#games" data-i18n="nav.games">Spelen</a>
@@ -227,6 +320,7 @@
     </div>
     <nav aria-label="Mer">
       <a href="/privacy.html" data-i18n="footer.privacy">Integritetspolicy</a>
+      <a href="/llms.txt" data-i18n="footer.llms">Sajten i korthet</a>
       <a href="https://github.com/Niklaser74/snailmageddon" rel="noopener" data-i18n="footer.source">Källkod på GitHub</a>
       <a href="mailto:hej@snails.se" data-i18n="footer.contact">hej@snails.se</a>
     </nav>
